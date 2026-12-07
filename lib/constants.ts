@@ -17,16 +17,16 @@ export const CLOUDINARY = {
 
 export const PLACEHOLDERS = {
   profile:   'https://w9cysoaxfshj0nmr.public.blob.vercel-storage.com/assets/Portrait/profile.png',
-  banner:    'https://w9cysoaxfshj0nmr.public.blob.vercel-storage.com/assets/Lifestyle/fall-banner.png',
+  banner:    'https://w9cysoaxfshj0nmr.public.blob.vercel-storage.com/assets/Lifestyle/winter-banner.png',
   thumbnail: 'https://w9cysoaxfshj0nmr.public.blob.vercel-storage.com/assets/Portrait/profile.png',
 } as const
 
 export const SEASON = {
-  current:     'fall',
-  label:       'Fall 2026',
+  current:     'winter',
+  label:       'Winter 2026',
   bookingOpen: true,
-  cta:         'Fall booking season is open — limited dates available.',
-  bannerKey:   'fall-banner',
+  cta:         'Holiday sessions available — book before December 20.',
+  bannerKey:   'winter-banner',
 } as const
 
 export const SOCIAL_SIZES = {

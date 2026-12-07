@@ -18,7 +18,7 @@ export const metadata: Metadata = {
     description: 'Professional photography platform.',
     url: 'https://amandaland.vercel.app',
     siteName: 'Amanda Photography',
-    images: [{ url: 'https://res.cloudinary.com/dz0zxxd7d/image/upload/c_fill,w_1200,h_630,q_auto,f_auto/amandaland/Lifestyle/fall-banner' }],
+    images: [{ url: 'https://res.cloudinary.com/dz0zxxd7d/image/upload/c_fill,w_1200,h_630,q_auto,f_auto/amandaland/Lifestyle/winter-banner' }],
   },
 }
 
